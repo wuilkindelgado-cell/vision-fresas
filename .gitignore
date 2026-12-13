@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.godson/
+build*/
+dist*/
+ENTREGA*/
+*.zip
+data/
+runs/
+resultados/
+Resultados_fresas/
+*.pt
